@@ -1,0 +1,21 @@
+BANK DEMO — WERSJA ALTERNATYWNA
+
+1. Rozpakuj ZIP.
+2. W repozytorium GitHub Pages usuń stare pliki i wgraj pliki z tego folderu:
+   index.html, manifest.webmanifest, sw.js, icon.svg
+   (INSTRUKCJA.txt jest tylko pomocą).
+3. Zatwierdź zmiany (Commit changes).
+4. Otwórz swoją stronę GitHub Pages na telefonie. Jeśli aplikacja była już zainstalowana,
+   zamknij ją całkowicie i uruchom ponownie; w razie starej wersji odśwież stronę w Chrome.
+5. Na ekranie wejściowym wpisz dowolny tekst w polu „Hasło”. Nie używaj prawdziwego hasła.
+
+FUNKCJE:
+- fikcyjne saldo edytowane w zakładce Więcej > Zarządzaj saldem i historią,
+- dodawanie i usuwanie przykładowych operacji,
+- zakładki Start, Historia, Przelewy, Konto, Więcej,
+- lokalny zapis zmian w pamięci przeglądarki na tym urządzeniu.
+
+WAŻNE:
+To niezależna aplikacja demonstracyjna, nie jest aplikacją Alior Banku.
+Nie łączy się z bankiem, nie weryfikuje haseł i nie wykonuje przelewów.
+Wszystkie operacje są fikcyjne i oznaczone jako PRZYKŁAD.

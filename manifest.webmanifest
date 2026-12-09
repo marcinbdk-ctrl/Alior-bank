@@ -1,18 +1,1 @@
-{
-  "name": "Alior Bank – wersja alternatywna",
-  "short_name": "Alior Bank",
-  "description": "Niezależna demonstracyjna aplikacja do przykładowej historii operacji.",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#f4f5f7",
-  "theme_color": "#b5122b",
-  "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
-}
+{"name":"Bank Demo — wersja alternatywna","short_name":"Bank Demo","start_url":"./","display":"standalone","background_color":"#f3f5f7","theme_color":"#a71930","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
